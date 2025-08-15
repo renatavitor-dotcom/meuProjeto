@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minha Página Pessoal</title>
+    <link rel="stylesheet" href="estilo.css"> 
+    <style>
+        .lista{
+            color: red;
+        }
+    </style>
+    <!-- Conecte ao CSS externo -->
+</head>
+<body>
+    <!-- Cabeçalho -->
+    <header>
+        <h1>Seu Nome</h1>
+        <img src="sua-imagem.jpg" alt="Imagem de Perfil">
+    </header>
+
+    <!-- Sobre Mim -->
+    <section>
+        <h2>Sobre Mim</h2>
+        <p>Texto sobre você, seus hobbies e interesses...</p>
+    </section>
+
+    <!-- Hobbies -->
+    <section>
+        <h2>Meus Hobbies</h2>
+        <ul>
+            <li class="
+            ">Hobby 1</li>
+            <li class="lista">Hobby 2</li>
+            <li class="lista">Hobby 3</li>
+        </ul>
+    </section>
+
+    <!-- Favoritos -->
+    <section>
+        <h2>Favoritos</h2>
+        <ol>
+            <li>Série ou Livro 1</li>
+            <li>Série ou Livro 2</li>
+            <li>Série ou Livro 3</li>
+        </ol>
+    </section>
+
+    <!-- Galeria de Fotos -->
+    <section>
+        <h2>Galeria</h2>
+        <img src="imagem1.jpg" alt="Foto 1">
+        <img src="imagem2.jpg" alt="Foto 2">
+        <img src="imagem3.jpg" alt="Foto 3">
+    </section>
+
+    <!-- Contato -->
+    <section>
+        <h2>Contato</h2>
+        <form action="/enviar" method="POST">
+            <label for="nome">Nome:</label>
+            <input type="text" id="nome" name="nome" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="mensagem">Mensagem:</label>
+            <textarea id="mensagem" name="mensagem" rows="4"></textarea>
+
+            <button type="submit">Enviar</button>
+        </form>
+    </section>
+
+    <!-- Rodapé -->
+    <footer>
+        <p>"Sua frase favorita"</p>
+    </footer>
+</body>
+</html>

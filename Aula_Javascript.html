@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <script>
+        let idade = 20; // Variável que pode mudar
+        const nome = "Alice"; // Variável constante
+   </script> 
+
+   <script>
+         let aluno = "João"; // string
+         let matricula = 15;    // number
+         let aprovado = false; // boolean
+   </script>
+
+<!--imprimir variáveis no console-->
+   <script>
+      let cidade = "São Paulo";
+      let populacao = 12345678;
+      let cidadeCapital = true;
+
+     console.log(cidade, populacao, cidadeCapital);
+   </script>
+
+   <script>
+        let idadeNova = 18;
+        console.log(idadeNova >= 18); // true
+        console.log(idadeNova < 18 || idadeNova > 60); // false
+   </script>
+
+   <script>
+        let nota = 8;
+        if (nota >= 6) {
+            console.log("Aprovado");
+            alert("Aprovado");
+        } else {
+            console.log("Reprovado");
+            alert("Reprovado");
+        }
+   </script>
+
+   <script>
+    let notaFinal = 9;
+        if (notaFinal >= 8) {
+            console.log("Excelente");
+        } else if (notaFinal >= 6) {
+            console.log("Bom");
+        } else {
+            console.log("Precisa melhorar");
+        }
+   </script>
+
+   <script>
+    for (let index = 1; index <= 10; index++) {
+            console.log("Número: " + index);
+        }
+   </script>
+
+   <script>
+    let contador = 2;
+        while (contador <= 10) {
+            console.log("Contagem: " + contador);
+            contador++;
+        }
+   </script>
+
+   <script>
+     function saudacao(nome) {
+            console.log("Olá, " + nome + "!");
+        }
+        saudacao("Maria"); // Chamada da função
+
+        function somar(a, b) {
+            return a + b;
+        }
+        let resultado = somar(5, 10);
+        console.log(resultado); // 15
+   </script>
+</body>
+</html>

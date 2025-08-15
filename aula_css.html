@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minha Primeira página HTML</title>
+    
+    <style>
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        nav {
+            background-color: #4f4d4d;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+
+        ul {
+            list-style-type: none;
+        }
+
+        li {
+            display: inline;
+            margin-right: 10px;
+        }
+
+        
+        a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .banner {
+            
+            width: 100%;
+            height: auto;
+        }
+        
+        #bolo {
+            width: 500px;
+            height: 600px;
+        }
+
+        table, th, td {
+            border: 1px solid #333;
+            padding: 10px;
+            text-align: left;
+        }
+
+        .primeiraDobra{
+            margin-top: 20px;
+            margin-bottom: 20px;
+            background-color: #555;
+        }
+
+
+    </style>-->
+</head>
+<body>
+
+<!-- Cabeçalho com Navegação -->
+<header>
+   
+    <nav style="background-color: blue;">
+        <ul style="color: black; display: inline; margin-right: 10px;">
+            <li ><a href="#inicio">Início</a></li>
+            <li ><a href="#sobre">Sobre</a></li>
+            <li ><a style="text-decoration: none;" href="#contato">Contato</a></li>
+        </ul>
+    </nav>
+</header>
+
+
+<!-- Página Inicial -->
+
+ 
+    <!-- Imagem de banner -->
+    <img class="banner" src="banner.png" alt="Banner sobre html">
+    
+    <!-- Seção sobre aprender programação -->
+    <section class="primeiraDobra">
+        <h1>Bem-vindo à nossa Página</h1>
+        <br/>
+        <h3>Como Aprender Programação de Forma Divertida</h3>
+        <p>Aprender programação pode ser divertido e envolvente! Explore tutoriais interativos, participe de jogos de lógica e resolva desafios que incentivem o aprendizado prático. Quanto mais você pratica, mais aprende!</p>
+    </section>
+
+    <!-- Seção de receita de bolo de chocolate -->
+    <section>
+        <img id="bolo" src="bolo_de_chocolate.jpg" alt="Imagem de bolo de chocolate">
+        <h3>Passos para Fazer um Bolo de Chocolate</h3>
+        <ol>
+            <li>Pré-aqueça o forno a 180°C.</li>
+            <li>Unte uma forma com manteiga e farinha.</li>
+            <li>Em uma tigela, misture os ingredientes secos: farinha, açúcar e chocolate em pó.</li>
+            <li>Adicione os ovos, leite e óleo e misture bem.</li>
+            <li>Despeje a massa na forma e asse por 35-40 minutos.</li>
+            <li>Deixe esfriar, desenforme e aproveite!</li>
+        </ol>
+        
+        <p>Para uma receita completa, <a href="https://www.youtube.com/results?search_query=receita+bolo+de+chocolate" target="_blank">clique aqui</a>.</p>
+    </section>
+
+    <!-- Seção de curiosidades sobre Halloween -->
+    <section>
+        <h3>Curiosidades sobre o Halloween</h3>
+        <ul>
+            <li>O Halloween é celebrado no dia 31 de outubro.</li>
+            <li>A tradição de usar fantasias começou com os celtas.</li>
+            <li>As cores tradicionais são laranja e preto.</li>
+            <li>O Halloween é muito popular nos Estados Unidos e Canadá.</li>
+        </ul>
+    </section>
+
+    <!-- Seção de tabela de produtos -->
+    <section>
+        <h3>Produtos da Loja de Artigos Esportivos</h3>
+        <table>
+            <tr>
+                <th>Quantidade</th>
+                <th>Produto</th>
+                <th>Valor (R$)</th>
+            </tr>
+            <tr>
+                <td>10</td>
+                <td>Bola de Futebol</td>
+                <td>50,00</td>
+            </tr>
+            <tr>
+                <td>5</td>
+                <td>Camisa Esportiva</td>
+                <td>70,00</td>
+            </tr>
+            <tr>
+                <td>20</td>
+                <td>Garrafa de Água</td>
+                <td>25,00</td>
+            </tr>
+        </table>
+    </section>
+
+    
+</body>
+</html>

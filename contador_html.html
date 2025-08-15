@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de Nomes com Contador</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-top: 50px;
+        }
+        h1 {
+            color: #333;
+        }
+        #nameList {
+            list-style-type: none;
+            padding: 0;
+        }
+        #nameList li {
+            margin: 5px 0;
+            padding: 5px 10px;
+            background-color: #f0f0f0;
+            border-radius: 5px;
+            width: 200px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Adicionar Nomes</h1>
+
+    <!-- Formulário para adicionar nomes -->
+    <form id="nameForm">
+        <label for="name">Nome:</label>
+        <input type="text" id="name" required>
+        <button type="submit">Adicionar</button>
+    </form>
+
+    <!-- Contador de nomes -->
+    <h2>Total de Nomes: <span id="nameCount">0</span></h2>
+
+    <!-- Lista de nomes -->
+    <ul id="nameList"></ul>
+
+    <script>
+        // Referências aos elementos do HTML
+        const nameForm = document.getElementById('nameForm');
+        const nameInput = document.getElementById('name');
+        const nameList = document.getElementById('nameList');
+        const nameCount = document.getElementById('nameCount');
+
+        // Função para adicionar nome à lista e atualizar o contador
+        nameForm.addEventListener('submit', function(event) {
+            event.preventDefault(); // Previne o envio do formulário
+
+            // Cria um novo item de lista com o nome
+            const nameItem = document.createElement('li');
+            nameItem.textContent = nameInput.value;
+            nameList.appendChild(nameItem);
+
+            // Incrementa o contador
+            nameCount.textContent = nameList.children.length;
+
+            // Limpa o campo de entrada
+            nameInput.value = '';
+        });
+    </script>
+
+  
+
+</body>
+</html>
